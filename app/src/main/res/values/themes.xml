@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.TP11" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
